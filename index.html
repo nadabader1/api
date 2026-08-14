@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Smartphones API Task</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            <span>P</span>
+            PocketLab
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#products">Products</a></li>
+        </ul>
+
+        <a href="#products" class="nav-button">
+            Explore Shop →
+        </a>
+    </nav>
+
+
+    
+    <header class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="small-title">
+                API-POWERED PRODUCT EXPLORER
+            </p>
+
+            <h1>
+                Smart picks.
+                <span>Clear choices.</span>
+            </h1>
+
+            <p class="hero-description">
+                Explore products, compare prices and ratings,
+                and view complete product details using DummyJSON API.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#products" class="primary-button">
+                    Browse Products →
+                </a>
+
+                <a href="#categories" class="secondary-button">
+                    View Categories
+                </a>
+            </div>
+
+            <div class="statistics">
+                <div>
+                    <strong>10+</strong>
+                    <span>Products</span>
+                </div>
+
+                <div>
+                    <strong>24</strong>
+                    <span>Categories</span>
+                </div>
+
+                <div>
+                    <strong>100%</strong>
+                    <span>API Powered</span>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="hero-design">
+            <div class="circle"></div>
+
+            <div class="phone back-phone">
+                <span>POCKET</span>
+            </div>
+
+            <div class="phone front-phone">
+                <div class="phone-camera"></div>
+
+                <div class="phone-content">
+                    <small>NEW PRODUCTS</small>
+                    <h2>Find your next favorite.</h2>
+                    <span>↗</span>
+                </div>
+            </div>
+
+            <div class="rating-card">
+                ⭐ 4.8
+                <small>Top Rated</small>
+            </div>
+        </div>
+
+    </header>
+
+
+    
+    <section class="categories-section" id="categories">
+
+        <div class="section-header">
+            <div>
+                <p class="small-title">SHOP YOUR WAY</p>
+                <h2>Choose a Category</h2>
+            </div>
+
+            <p>
+                Click any category to fetch its products from the API.
+            </p>
+        </div>
+
+
+        <div class="loader categories-loader">
+            <div class="spinner"></div>
+            <p>Loading categories...</p>
+        </div>
+
+
+        <div class="categories-container"></div>
+
+    </section>
+
+
+   
+    <section class="products-section" id="products">
+
+        <div class="products-header">
+            <div>
+                <p class="small-title">CURATED FOR YOU</p>
+
+                <h2 class="category-title">
+                    Smartphones
+                </h2>
+
+                <p class="products-count"></p>
+            </div>
+
+
+            <div class="search-container">
+                <span>⌕</span>
+
+                <input
+                    type="search"
+                    class="search-input"
+                    placeholder="Search products..."
+                >
+            </div>
+        </div>
+
+
+        <div class="loader products-loader">
+            <div class="spinner"></div>
+            <p>Loading products...</p>
+        </div>
+
+
+        <div class="products-error"></div>
+
+        <div class="products-container"></div>
+
+    </section>
+
+
+    
+    <div class="product-modal d-none" id="productModal">
+
+        <div class="modal-overlay"></div>
+
+        <div class="modal-box">
+
+            <button class="close-modal" type="button">
+                ×
+            </button>
+
+
+            <div class="loader details-loader">
+                <div class="spinner"></div>
+                <p>Loading product details...</p>
+            </div>
+
+
+            <div class="product-details"></div>
+
+        </div>
+
+    </div>
+
+
+    
+    <footer>
+        <a href="#home" class="logo footer-logo">
+            <span>P</span>
+            PocketLab
+        </a>
+
+        <p>
+            Educational API Task using DummyJSON
+        </p>
+
+        <a href="#home">
+            Back to top ↑
+        </a>
+    </footer>
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    
+    <script src="./main.js"></script>
+
+</body>
+</html>
